@@ -1,13 +1,10 @@
 # 🔎 Radar de Vagas Tech
-Automação para coleta, filtragem e organização de oportunidades na área de tecnologia, desenvolvida com n8n e integração de diferentes fontes de dados.
-
-### Sobre o projeto
 O **Radar de Vagas Tech** é um projeto pessoal criado para tornar a busca por oportunidades profissionais mais organizada e eficiente.
 
 A automação reúne vagas de diferentes fontes, aplica critérios de filtragem e compara os registros encontrados com oportunidades já armazenadas, reduzindo a ocorrência de duplicidades.
 
 Além disso, envia por e-mail as novas oportunidades encontradas no dia.
-## Problema que busca resolver
+## 🎯 Problema que busca resolver
 A procura por vagas de tecnologia envolve consultar diferentes plataformas, analisar descrições e identificar oportunidades compatíveis com os objetivos profissionais.
 
 Esse processo pode ser repetitivo e consumir bastante tempo.
@@ -51,7 +48,7 @@ O projeto é executado localmente no n8n, utilizando Docker como ambiente de exe
 - **HTML:** extração de conteúdo.
 - **JSON:** estruturação e manipulação dos dados.
 - **Google Sheets:** armazenamento e comparação de registros.
-- **Gmail:** integração para envio de mensagens.
+- **Gmail:** envio automático de novas oportunidades.
 
 ## 🚧 Status do projeto
 Em desenvolvimento. O projeto recebe melhorias nas integrações, nos critérios de filtragem e no processamento das oportunidades.
