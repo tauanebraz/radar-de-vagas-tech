@@ -39,6 +39,13 @@ Integração com Gmail para envio automático das novas vagas encontradas pelo f
 
 ## 🖥️ Demonstração do workflow
 O projeto é executado localmente no n8n, utilizando Docker como ambiente de execução.
+<p align="center">
+  <img
+    src="docs/imagens/workflow-radar-vagas-tech.png"
+    alt="Workflow do Radar de Vagas Tech no n8n"
+    width="100%"
+  />
+</p>
 
 ## 🛠️ Tecnologias e ferramentas
 - **n8n:** construção e execução dos fluxos de automação.
